@@ -38,6 +38,10 @@ Validates the skill file's frontmatter and content. It cannot test the app's pau
 - Remote control must be enabled separately; this skill only keeps the session alive.
 - Needs a `sleep` command (Git Bash on Windows, any POSIX shell elsewhere).
 
+## More from Kutup Labs
+
+Other tools: [github.com/kutuplabs](https://github.com/kutuplabs). Turkish finance and regulation data APIs: [apify.com/kutuplabs](https://apify.com/kutuplabs).
+
 ## License
 
 MIT
