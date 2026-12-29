@@ -17,11 +17,25 @@ keep-awake skill: OK
 
 ## Install
 
-Copy the `keep-awake` folder into your skills directory:
+Copy the `keep-awake` folder into your skills directory (create it first, otherwise the file lands in the wrong place).
+
+macOS, Linux or Git Bash:
 
 ```
-cp -r keep-awake ~/.claude/skills/
+git clone https://github.com/kutuplabs/claude-keep-awake-skill
+mkdir -p ~/.claude/skills
+cp -r claude-keep-awake-skill/keep-awake ~/.claude/skills/
 ```
+
+Windows PowerShell:
+
+```powershell
+git clone https://github.com/kutuplabs/claude-keep-awake-skill
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+Copy-Item -Recurse -Force claude-keep-awake-skill\keep-awake "$HOME\.claude\skills\"
+```
+
+Start a new session and type `/keep-awake`.
 
 ## Usage
 
