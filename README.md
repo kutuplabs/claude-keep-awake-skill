@@ -23,7 +23,7 @@ In Claude Code 2.1.275 or later:
 /plugin install keep-awake --marketplace kutuplabs/claude-keep-awake-skill
 ```
 
-From a terminal: `claude plugin install keep-awake --marketplace kutuplabs/claude-keep-awake-skill`. Then start a new session and type `/keep-awake:keep-awake`. To remove it: `claude plugin uninstall keep-awake`.
+From a terminal (2.1.292 or later): `claude plugin install keep-awake --marketplace kutuplabs/claude-keep-awake-skill`. Then start a new session and type `/keep-awake:keep-awake`. To remove it: `claude plugin uninstall keep-awake`.
 
 ### Manual install
 
