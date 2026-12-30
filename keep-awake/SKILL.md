@@ -1,6 +1,6 @@
 ---
 name: keep-awake
-version: 1.0.0
+version: 1.0.1
 description: Keeps this session reachable from mobile by running a sleep in the background, which prevents the desktop app's idle pause (about 15 minutes). Use when the user says "keep this session awake", "I want to continue from my phone", "remote control keeps closing", "the session goes offline", or "/keep-awake". Stop with "/keep-awake stop".
 allowed-tools:
   - Bash

@@ -1,0 +1,24 @@
+{
+  "name": "kutuplabs-keep-awake",
+  "owner": {
+    "name": "Kutup Labs",
+    "url": "https://github.com/kutuplabs"
+  },
+  "metadata": {
+    "description": "Keeps an idle Claude Code desktop session from being paused, so it stays reachable from your phone through remote control"
+  },
+  "plugins": [
+    {
+      "name": "keep-awake",
+      "source": "./",
+      "description": "Keeps an idle Claude Code desktop session from being paused, so it stays reachable from your phone through remote control",
+      "category": "productivity",
+      "keywords": [
+        "remote-control",
+        "keep-awake",
+        "idle",
+        "session"
+      ]
+    }
+  ]
+}

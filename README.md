@@ -17,7 +17,17 @@ keep-awake skill: OK
 
 ## Install
 
-Copy the `keep-awake` folder into your skills directory (create it first, otherwise the file lands in the wrong place).
+In Claude Code 2.1.275 or later:
+
+```
+/plugin install keep-awake --marketplace kutuplabs/claude-keep-awake-skill
+```
+
+From a terminal: `claude plugin install keep-awake --marketplace kutuplabs/claude-keep-awake-skill`. Then start a new session and type `/keep-awake:keep-awake`. To remove it: `claude plugin uninstall keep-awake`.
+
+### Manual install
+
+This gives the shorter command `/keep-awake`. Copy the `keep-awake` folder into your skills directory (create it first, otherwise the file lands in the wrong place).
 
 macOS, Linux or Git Bash:
 
@@ -39,7 +49,7 @@ Start a new session and type `/keep-awake`.
 
 ## Usage
 
-In a session:
+In a session (with the plugin, write `/keep-awake:keep-awake` instead of `/keep-awake`):
 
 - `/keep-awake` - keep the session awake for 7 days
 - `/keep-awake 1d`, `/keep-awake 2h`, `/keep-awake 600` - custom duration
