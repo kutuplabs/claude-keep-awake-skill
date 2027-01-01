@@ -10,4 +10,6 @@ assert.match(fm[1], /^description: .{20,1024}$/m);
 assert.match(fm[1], /^allowed-tools:\n  - Bash\n  - TaskStop$/m);
 assert.match(text, /run_in_background: true/);
 assert.match(text, /^sleep 604800$/m);
+assert.match(text, /\*\*Keep computer awake\*\*/, 'the reminder about computer sleep is missing');
+assert.match(text, /stop the old one with `TaskStop`/);
 console.log('keep-awake skill: OK');

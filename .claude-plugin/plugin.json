@@ -1,6 +1,6 @@
 {
   "name": "keep-awake",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Keeps an idle Claude Code desktop session from being paused, so it stays reachable from your phone through remote control",
   "author": {
     "name": "Kutup Labs",

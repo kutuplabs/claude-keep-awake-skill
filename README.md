@@ -6,6 +6,8 @@ A one-file [Claude Code skill](https://docs.claude.com/en/docs/claude-code/skill
 
 It works by starting `sleep 604800` as a background task. A session with a live background task is not idle-paused. No model turns, no tokens.
 
+**It keeps the session alive, not the computer.** If the computer goes to sleep, your phone loses the session until it wakes up. Before you leave, turn on **Keep computer awake** in the desktop app (Settings > Desktop app, or Settings > This computer > System). Closing a laptop lid [still puts it to sleep](https://code.claude.com/docs/en/desktop-scheduled-tasks).
+
 ## Sample output
 
 The self-check (real run):
@@ -52,7 +54,7 @@ Start a new session and type `/keep-awake`.
 In a session (with the plugin, write `/keep-awake:keep-awake` instead of `/keep-awake`):
 
 - `/keep-awake` - keep the session awake for 7 days
-- `/keep-awake 1d`, `/keep-awake 2h`, `/keep-awake 600` - custom duration
+- `/keep-awake 1d`, `/keep-awake 2h`, `/keep-awake 600` - custom duration; replaces the one already running in this session
 - `/keep-awake stop` - stop the background sleep
 
 or just say "keep this session awake".
